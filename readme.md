@@ -5,3 +5,10 @@
     > git init
 - ellenőrzés, mi módosult?
     > git status
+- minden fájlt amiben történt módosulás szeretnék az új verzióba elmenteni:
+    > git add .
+- felhasználónév és email beállítása
+    > git config user.name ...
+    > got config user.email ...
+- új verzió megszületése (commit)
+    > git commit -m "init"
