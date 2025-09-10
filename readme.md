@@ -12,3 +12,13 @@
     > got config user.email ...
 - új verzió megszületése (commit)
     > git commit -m "init"
+
+## Távoli repo létrehozása, összekapcsolás 
+
+- GitHub új repo létrehozás
+- összekapcsolás:
+    > git remote add origin https://token@github.com/szabikapvp/counter.git
+- első push:
+    > git push -u origin master
+- további push-oknál:
+    > git push
